@@ -2,6 +2,10 @@
 
 A Windows app (Arabic interface) that helps pharmacists check a prescription before dispensing it.
 
+![A sample prescription with warnings for a duplicate ingredient, a penicillin allergy and pregnancy](docs/screenshots/check.png)
+
+Shown with a made-up sample patient.
+
 It warns about:
 - the same active ingredient under two brand names, and two drugs from the same class
 - more than the usual maximum daily dose
