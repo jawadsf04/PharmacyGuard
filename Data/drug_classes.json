@@ -1,0 +1,42 @@
+{
+  "_comment": "ATC code prefix -> Arabic class name, and English words used in label 'drug interactions' text for that class. duplicateDangerPrefixes: two different drugs in the same group (3rd ATC level) = therapeutic duplication (red).",
+  "duplicateDangerPrefixes": ["M01A", "N02A", "A02BC", "A02BA", "C10AA", "R06A", "C09A", "C09C", "C07A", "C08C", "B01AA", "B01AF", "N06AB", "N05BA", "J01", "A10BB", "H02AB"],
+  "names": {
+    "M01A": "مضادات الالتهاب غير الستيرويدية (NSAIDs)",
+    "N02A": "المسكنات الأفيونية",
+    "N02B": "مسكنات وخافضات حرارة أخرى",
+    "J01C": "مضادات حيوية - بنسلينات",
+    "J01D": "مضادات حيوية - سيفالوسبورينات",
+    "J01F": "مضادات حيوية - ماكروليد",
+    "J01M": "مضادات حيوية - كينولونات",
+    "A02BC": "مثبطات مضخة البروتون (PPI)",
+    "A02BA": "حاصرات H2",
+    "R06A": "مضادات الهيستامين",
+    "C09A": "مثبطات ACE",
+    "C09C": "حاصرات مستقبلات الأنجيوتنسين (ARB)",
+    "C07A": "حاصرات بيتا",
+    "C08C": "حاصرات قنوات الكالسيوم",
+    "C10AA": "الستاتينات (خافضات الكوليسترول)",
+    "C03": "مدرات البول",
+    "B01A": "مضادات التخثر / مميعات الدم",
+    "A10B": "خافضات سكر فموية",
+    "N06AB": "مضادات اكتئاب SSRI",
+    "N05BA": "البنزوديازيبينات",
+    "H02AB": "الكورتيزونات"
+  },
+  "interactionKeywords": {
+    "M01A": ["NSAID", "nonsteroidal anti-inflammatory"],
+    "B01A": ["anticoagulant", "warfarin", "antiplatelet"],
+    "C09A": ["ACE inhibitor", "angiotensin"],
+    "C09C": ["angiotensin II receptor", "ARB"],
+    "C03":  ["diuretic"],
+    "C07A": ["beta-blocker", "beta blocker", "beta-adrenergic blocking"],
+    "N06AB": ["SSRI", "selective serotonin reuptake"],
+    "N02A": ["opioid", "narcotic"],
+    "N05BA": ["benzodiazepine", "CNS depressant"],
+    "A10": ["insulin", "hypoglycemic", "antidiabetic"],
+    "A02BC": ["proton pump inhibitor"],
+    "J01M": ["quinolone"],
+    "H02AB": ["corticosteroid"]
+  }
+}

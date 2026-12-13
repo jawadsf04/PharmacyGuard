@@ -1,0 +1,19 @@
+{
+  "_comment": "Iranian pharmaceutical manufacturers. Iranian products are usually named 'generic name + company' (e.g. 'Amoxicillin Daana', 'Methyldopa Darou Pakhsh'), so the app removes the company name and looks up the generic. Add more names here (English spellings and Persian).",
+  "names": [
+    "darou pakhsh", "darou paksh", "daru pakhsh", "darupakhsh", "daroupakhsh",
+    "daana", "dana pharma", "exir", "farabi", "tehran chemie", "tehran shimi", "jaber ebne hayyan", "jaber ibn hayyan", "jaber",
+    "osveh", "osve", "sobhan", "sobhan darou", "hakim", "abidi", "dr abidi", "dr. abidi", "razak", "cosar", "kosar",
+    "zahravi", "aburaihan", "abu reyhan", "iran hormone", "alborz darou", "alborz daru", "pars darou", "pars daru",
+    "sina darou", "sinadarou", "sina daru", "shahre daru", "shahr daru", "rouz darou", "ruz darou", "loghman", "kimiadarou", "kimia darou",
+    "mehr darou", "actoverco", "cinnagen", "aryogen", "pooyesh darou", "pouyesh darou", "amin", "amin pharma", "behvazan", "iran darou", "iran daru",
+    "arya", "raha", "ramopharmin", "samisaz", "shafa", "tolid daru", "toliddaru", "hejrat", "kharazmi", "bakhtar bioshimi", "faran shimi",
+    "avicenna", "caspian tamin", "caspian", "behestan", "barij", "barij essence", "goldaru", "gol daru", "poursina", "vitane", "minoo",
+    "iran najo", "modava", "darou darman pars", "dr. jalinous", "jalinous", "zist daru", "nano alvand", "erfan darou", "parsian", "temad",
+    "darou sazi", "darusazi", "pharmaceutical co", "pharma co",
+    "داروپخش", "دارو پخش", "دانا", "اکسیر", "فارابی", "تهران شیمی", "جابرابن حیان", "جابر ابن حیان", "اسوه", "سبحان", "حکیم", "عبیدی",
+    "رازک", "کوثر", "زهراوی", "ابوریحان", "ایران هورمون", "البرز دارو", "پارس دارو", "سینا دارو", "شهر دارو", "روز دارو", "لقمان",
+    "کیمیدارو", "مهردارو", "مهر دارو", "امین", "بهوزان", "ایران دارو", "رها", "شفا", "تولید دارو", "خوارزمی", "باریج", "باریج اسانس",
+    "گل دارو", "گلدارو", "پورسینا", "ویتان", "سیناژن", "آریوژن", "پویش دارو", "تماد", "کاسپین تامین", "هجرت", "ایران ناژو", "مینو"
+  ]
+}

@@ -1,0 +1,10 @@
+[
+  { "id": "penicillin",     "nameAr": "البنسلين ومشتقاته",            "atc": ["J01C"],            "crossAtc": ["J01D"], "nameKeywords": ["cillin"] },
+  { "id": "cephalosporin",  "nameAr": "السيفالوسبورين",               "atc": ["J01DB", "J01DC", "J01DD", "J01DE", "J01DI"], "crossAtc": ["J01C"], "nameKeywords": ["cef", "ceph"] },
+  { "id": "sulfa",          "nameAr": "السلفا (سلفوناميد)",            "atc": ["J01E"],            "crossAtc": [],       "nameKeywords": ["sulfa"] },
+  { "id": "nsaid",          "nameAr": "الأسبرين ومضادات الالتهاب (NSAIDs)", "atc": ["M01A", "N02BA"], "crossAtc": [],   "nameKeywords": [] },
+  { "id": "macrolide",      "nameAr": "الماكروليد (أزيثرومايسين...)",  "atc": ["J01FA"],           "crossAtc": [],       "nameKeywords": ["erythromycin", "azithromycin", "clarithromycin", "roxithromycin"] },
+  { "id": "quinolone",      "nameAr": "الكينولون (سيبروفلوكساسين...)", "atc": ["J01M"],            "crossAtc": [],       "nameKeywords": ["floxacin"] },
+  { "id": "tetracycline",   "nameAr": "التتراسيكلين",                  "atc": ["J01A"],            "crossAtc": [],       "nameKeywords": ["cycline"] },
+  { "id": "opioid",         "nameAr": "المورفين / الكودايين (أفيونات)", "atc": ["N02A", "R05DA"],  "crossAtc": [],       "nameKeywords": [] }
+]

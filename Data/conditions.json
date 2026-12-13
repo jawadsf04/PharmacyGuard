@@ -1,0 +1,19 @@
+[
+  { "id": "pregnancy",     "nameAr": "حمل",                               "keywords": ["pregnan"] },
+  { "id": "breastfeeding", "nameAr": "رضاعة طبيعية",                       "keywords": ["nursing", "breast-feeding", "breastfeeding", "lactation"] },
+  { "id": "kidney",        "nameAr": "قصور / مرض في الكلى",                 "keywords": ["renal", "kidney"] },
+  { "id": "liver",         "nameAr": "مرض في الكبد",                        "keywords": ["hepatic", "liver"] },
+  { "id": "asthma",        "nameAr": "ربو",                                 "keywords": ["asthma", "bronchospasm"] },
+  { "id": "ulcer",         "nameAr": "قرحة معدة / نزيف هضمي",               "keywords": ["ulcer", "gastrointestinal bleeding", "GI bleeding", "stomach bleeding"] },
+  { "id": "hypertension",  "nameAr": "ضغط دم مرتفع",                        "keywords": ["hypertension", "high blood pressure"] },
+  { "id": "heart_failure", "nameAr": "قصور في القلب",                       "keywords": ["heart failure", "cardiac failure"] },
+  { "id": "heart_disease", "nameAr": "أمراض القلب / ذبحة / جلطة سابقة",     "keywords": ["myocardial infarction", "coronary", "arrhythmia", "QT prolongation", "heart disease"] },
+  { "id": "diabetes",      "nameAr": "سكري",                                "keywords": ["diabetes", "diabetic", "hypoglycemia", "hyperglycemia"] },
+  { "id": "bleeding",      "nameAr": "اضطرابات تخثر / يتناول مميعات دم",    "keywords": ["bleeding", "coagulation", "hemophilia", "anticoagulant"] },
+  { "id": "g6pd",          "nameAr": "نقص إنزيم G6PD (فول)",                "keywords": ["G6PD", "hemolytic anemia", "hemolysis"] },
+  { "id": "epilepsy",      "nameAr": "صرع / تشنجات",                        "keywords": ["seizure", "epilep", "convulsion"] },
+  { "id": "glaucoma",      "nameAr": "زرق (جلوكوما)",                       "keywords": ["glaucoma"] },
+  { "id": "prostate",      "nameAr": "تضخم البروستات / احتباس البول",       "keywords": ["prostatic hypertrophy", "urinary retention", "enlarged prostate"] },
+  { "id": "thyroid",       "nameAr": "أمراض الغدة الدرقية",                 "keywords": ["thyroid"] },
+  { "id": "myasthenia",    "nameAr": "الوهن العضلي",                        "keywords": ["myasthenia"] }
+]
